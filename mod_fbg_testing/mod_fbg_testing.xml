@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="4.0" client="site" method="upgrade">
+    <name>FBG Testverktyg</name>
+    <author>Falkenbergs kommun</author>
+    <version>1.0.0</version>
+    <description>Modul med olika testfunktioner</description>
+    <files>
+        <filename module="mod_fbg_testing">mod_fbg_testing.php</filename>
+        <filename>helper.php</filename>
+        <folder>tmpl</folder>
+    </files>
+    <config>
+    <fields name="params">
+        <fieldset name="basic">
+            <field name="debug" type="radio" default="0" label="Debug-läge"
+                   description="Visa felsökningsinfo, stäng av cache m.m. vid felsökning.">
+                <option value="1">Ja</option>
+                <option value="0">Nej</option>
+            </field>
+        </fieldset>
+    </fields>
+</config>
+</extension>
